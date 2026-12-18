@@ -94,7 +94,7 @@ ksp {
 
 dependencies {
     implementation(project(":insights"))
-    val composeBom = platform("androidx.compose:compose-bom:2025.09.00")
+    val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
     implementation(composeBom)
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.foundation:foundation")
@@ -110,11 +110,11 @@ dependencies {
     implementation("androidx.camera:camera-view:$camerax")
     implementation("com.google.zxing:core:3.5.3")
 
-    val room = "2.8.4"
+    val room = "2.8.5"
     implementation("androidx.room:room-runtime:$room")
     implementation("androidx.room:room-ktx:$room")
     ksp("androidx.room:room-compiler:$room")
-    implementation("androidx.work:work-runtime-ktx:2.11.2")
+    implementation("androidx.work:work-runtime-ktx:2.12.0")
     implementation("io.michaelrocks:libphonenumber-android:9.0.40")
     // SMS User Consent API: reads the one sign-in code from an SMS after the person taps Allow (no SMS permission).
     implementation("com.google.android.gms:play-services-auth-api-phone:18.3.1")
