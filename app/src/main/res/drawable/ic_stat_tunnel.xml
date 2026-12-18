@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- SPDX-FileCopyrightText: 2026 ExtraTunnel (Someet Shende, Shivansh Dwivedi) -->
+<!-- Status bar, notification action and Quick Settings tile: the mark in one colour. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="32" android:viewportHeight="32">
+    <path android:pathData="M12,7.5H6v17h6M20,7.5h6v17h-6" android:strokeColor="#FFFFFFFF" android:strokeWidth="3.2" android:fillColor="#00000000" />
+    <path android:pathData="M13,13h6v6h-6z" android:fillColor="#FFFFFFFF" />
+</vector>

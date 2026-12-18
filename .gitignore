@@ -1,0 +1,22 @@
+# Gradle and Android Studio
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Release material: never commit
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab
+dist/
+google-services.json
+
+# OS
+.DS_Store

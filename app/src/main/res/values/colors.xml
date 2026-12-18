@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- SPDX-FileCopyrightText: 2026 ExtraTunnel (Someet Shende, Shivansh Dwivedi) -->
+<resources>
+    <color name="accent">#FFFF5A1F</color>
+    <color name="icon_bg">#FF09090A</color>
+    <color name="icon_ink">#FFF7F5F0</color>
+    <color name="window_bg">#FFF7F5F0</color>
+</resources>

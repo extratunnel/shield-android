@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- SPDX-FileCopyrightText: 2026 ExtraTunnel (Someet Shende, Shivansh Dwivedi) -->
+<resources>
+    <!-- On-phone sealing from any app: the text-selection menu items and the share target. -->
+    <string name="seal_with">Seal with ExtraTunnel</string>
+    <string name="restore_with">Restore with ExtraTunnel</string>
+    <string name="seal_share">Seal &amp; share</string>
+
+    <!-- A see-through window: the sealing sheet draws its own scrim over the app that called it. -->
+    <style name="Theme.ExtraTunnel.Sheet" parent="Theme.ExtraTunnel">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Translucent</item>
+    </style>
+</resources>

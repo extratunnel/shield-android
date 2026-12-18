@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- SPDX-FileCopyrightText: 2026 ExtraTunnel (Someet Shende, Shivansh Dwivedi) -->
+<!-- Drawn from website/public/assets/mark.svg, the same shapes desktop/icons/make_icons.py uses. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="23.391" android:translateY="23.391" android:scaleX="1.9130" android:scaleY="1.9130">
+        <path android:pathData="M12,7.5H6v17h6M20,7.5h6v17h-6" android:strokeColor="#FFFFFFFF" android:strokeWidth="3" android:fillColor="#00000000" />
+        <path android:pathData="M13,13h6v6h-6z" android:fillColor="#FFFFFFFF" />
+    </group>
+</vector>

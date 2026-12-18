@@ -1,0 +1,4 @@
+# ExtraTunnel test domains: always blocked, so the DNS shield can be shown working.
+phish-test.extratunnel.ai
+malware-test.extratunnel.ai
+kyc-update-test.extratunnel.ai
