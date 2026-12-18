@@ -1,9 +1,25 @@
 <!-- readme:hero -->
 <div align="center">
 
-# ExtraTunnel Shield for Android
+<!-- art:start -->
+<p align="center">
+<a href="https://extratunnel.ai/?utm_source=github&utm_medium=readme&utm_campaign=shield-android"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/hero.svg"><img alt="ExtraTunnel Shield for Android: Calls, texts, links. Checked on your phone. Free, open-source phone security. Checks run on the device. Caller lookup is off by default." src=".github/readme/light/hero.svg" width="100%"></picture></a>
+</p>
+<!-- art:end -->
 
 **An open-source security app for your phone: it screens calls and texts, blocks phishing and trackers on the device, checks your apps, Wi-Fi and settings, and seals private text before you paste it into an AI.**
+
+<!-- art:start -->
+<p align="center">
+<a href="https://extratunnel.ai/download?utm_source=github&utm_medium=readme&utm_campaign=shield-android"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/btn-download.svg"><img alt="Download for Android" src=".github/readme/light/btn-download.svg" height="44"></picture></a>
+<a href="#build-from-source"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/btn-source.svg"><img alt="Build from source" src=".github/readme/light/btn-source.svg" height="44"></picture></a>
+<a href="https://extratunnel.ai/contact-sales?utm_source=github&utm_medium=readme&utm_campaign=shield-android"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/btn-companies.svg"><img alt="For companies" src=".github/readme/light/btn-companies.svg" height="44"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/screens.svg"><img alt="Screenshots: Calls, Unknown callers, with a tip; Texts, Scams flagged, links off; Links, Blocked before they load; AI, Sealed before you ask; DNS shield, Filters on the phone. Sample data." src=".github/readme/light/screens.svg" width="100%"></picture>
+</p>
+<!-- art:end -->
 
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-0c0c0d.svg)](LICENSE)
 [![CI](https://github.com/extratunnel/shield-android/actions/workflows/ci.yml/badge.svg)](https://github.com/extratunnel/shield-android/actions/workflows/ci.yml)
@@ -12,14 +28,15 @@
 
 [Download](https://extratunnel.ai/download?utm_source=github&utm_medium=readme&utm_campaign=shield-android) · [Build from source](#build-from-source) · [How it works](#how-it-works) · [What leaves your device](#what-leaves-your-device) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
-<br>
-
-<img src="docs/images/android-shields.png" width="270" alt="The Shields tab: ExtraTunnel as the default browser, messages and phone app, with counts of calls screened and texts checked">
-
 </div>
 
 <!-- readme:h:what-it-does -->
-## What it does
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-what-it-does.svg"><img alt="What it does: Every way a scam reaches your phone." src=".github/readme/light/h-what-it-does.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/features.svg"><img alt="What it does: Calls: A verdict on every call. Caller lookup is optional and off by default.; Texts: Scam and phishing texts are flagged and moved to Blocked.; Protected browser: Phishing pages are stopped before they load.; DNS shield: Filtering and per-app blocking through a local VPN on the phone.; Device checks: Screen lock, updates and risky settings, each with a fix.; Leaked passwords: k-anonymity: 5 of 40 hash characters leave the phone.; AI tab: Which apps reach AI services. Private details sealed on the phone.; Insights: Score, predictions, calls, apps, network and identity in one place.; Law readiness: A readiness map for 16 privacy laws, and what each device needs." src=".github/readme/light/features.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="what-it-does"></a><!-- art:heading ## What it does -->
 
 ExtraTunnel Shield is one app with a set of shields. Every check runs on the phone, and an account is optional.
 
@@ -46,7 +63,10 @@ ExtraTunnel Shield is one app with a set of shields. Every check runs on the pho
 The screenshots use the app's demo mode, which shows made-up data and is labelled on screen.
 
 <!-- readme:h:install -->
-## Install
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-install.svg"><img alt="Install: Get the app." src=".github/readme/light/h-install.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="install"></a><!-- art:heading ## Install -->
 
 - **Preview builds:** [extratunnel.ai/download](https://extratunnel.ai/download?utm_source=github&utm_medium=readme&utm_campaign=shield-android) (Android 10 or later). Builds are signed by ExtraTunnel; install the APK and allow the permissions each shield asks for.
 - **From source:** see [Build from source](#build-from-source). A debug build needs no signing key.
@@ -54,9 +74,18 @@ The screenshots use the app's demo mode, which shows made-up data and is labelle
 Google Play and F-Droid listings are on the roadmap, not live yet.
 
 <!-- readme:cta -->
+<!-- art:start -->
+<p>
+<a href="https://extratunnel.ai/contact-sales?utm_source=github&utm_medium=readme&utm_campaign=shield-android"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/btn-talk.svg"><img alt="Talk to us" src=".github/readme/light/btn-talk.svg" height="44"></picture></a>
+<a href="https://extratunnel.ai/get-demo?utm_source=github&utm_medium=readme&utm_campaign=shield-android"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/btn-backtest.svg"><img alt="Back-test your files" src=".github/readme/light/btn-backtest.svg" height="44"></picture></a>
+</p>
+<!-- art:end -->
 
 <!-- readme:h:build-from-source -->
-## Build from source
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-build-from-source.svg"><img alt="Build from source: Read it, build it, run it." src=".github/readme/light/h-build-from-source.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="build-from-source"></a><!-- art:heading ## Build from source -->
 
 You need **JDK 21** and the **Android SDK** (platform 36). Android Studio has both; or install the command-line tools and set `ANDROID_HOME`.
 
@@ -74,7 +103,10 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 Debug builds can show an offline demo mode (Settings), clearly labelled; release builds can't.
 
 <!-- readme:h:how-it-works -->
-## How it works
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-how-it-works.svg"><img alt="How it works: On the device first." src=".github/readme/light/h-how-it-works.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="how-it-works"></a><!-- art:heading ## How it works -->
 
 ```
                       Your phone
@@ -109,7 +141,10 @@ Debug builds can show an offline demo mode (Settings), clearly labelled; release
 More in [docs/architecture.md](docs/architecture.md).
 
 <!-- readme:h:what-leaves-your-device -->
-## What leaves your device
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-what-leaves-your-device.svg"><img alt="What leaves your device: Short, specific, and written down." src=".github/readme/light/h-what-leaves-your-device.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="what-leaves-your-device"></a><!-- art:heading ## What leaves your device -->
 
 The checks of calls, texts, links, apps, networks and settings run on the phone. This is everything the app sends, matching the list in **Settings > Connections this app makes** and the [privacy policy](https://extratunnel.ai/legal/privacy?utm_source=github&utm_medium=readme&utm_campaign=shield-android):
 
@@ -129,7 +164,10 @@ The checks of calls, texts, links, apps, networks and settings run on the phone.
 No analytics or advertising SDKs are in the app. Details and the code behind each row: [docs/privacy.md](docs/privacy.md).
 
 <!-- readme:h:status-and-roadmap -->
-## Status and roadmap
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-status-and-roadmap.svg"><img alt="Status and roadmap: What works today, and what is next." src=".github/readme/light/h-status-and-roadmap.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="status-and-roadmap"></a><!-- art:heading ## Status and roadmap -->
 
 **Preview (1.3.x).** Built by a small team and released in December 2026.
 
@@ -140,7 +178,10 @@ No analytics or advertising SDKs are in the app. Details and the code behind eac
 ExtraTunnel lowers risk; it can't remove it. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
 
 <!-- readme:h:what-are-we-selling -->
-## What are we selling?
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-what-are-we-selling.svg"><img alt="What are we selling?: Free apps. Paid help for companies." src=".github/readme/light/h-what-are-we-selling.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="what-are-we-selling"></a><!-- art:heading ## What are we selling? -->
 
 ExtraTunnel is **open core**, and we'd rather say so plainly:
 
@@ -150,7 +191,10 @@ ExtraTunnel is **open core**, and we'd rather say so plainly:
 There are no ads, and we don't sell data. Every shield in this app works without an account.
 
 <!-- readme:h:extratunnel-repositories -->
-## ExtraTunnel repositories
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-extratunnel-repositories.svg"><img alt="ExtraTunnel repositories: Five repos, one idea." src=".github/readme/light/h-extratunnel-repositories.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="extratunnel-repositories"></a><!-- art:heading ## ExtraTunnel repositories -->
 
 | Repository | What it is |
 | --- | --- |
@@ -161,17 +205,26 @@ There are no ads, and we don't sell data. Every shield in this app works without
 | [bench](https://github.com/extratunnel/bench) | The detection benchmark and its held-out data |
 
 <!-- readme:h:contributing -->
-## Contributing
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-contributing.svg"><img alt="Contributing: Help us catch more." src=".github/readme/light/h-contributing.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="contributing"></a><!-- art:heading ## Contributing -->
 
 Bug reports, new scam rules, country formats, translations and fixes are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md); AI coding agents read [AGENTS.md](AGENTS.md). Before your first pull request is merged you sign the [Contributor Licence Agreement](CLA.md) by replying to the CLA bot: you keep your copyright, and ExtraTunnel may offer your contribution under the AGPL-3.0 and under its commercial licence. Everyone follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 <!-- readme:h:security -->
-## Security
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-security.svg"><img alt="Security: Found a hole? Tell us privately." src=".github/readme/light/h-security.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="security"></a><!-- art:heading ## Security -->
 
 Found a vulnerability? Please don't open a public issue. Report it privately through [GitHub](https://github.com/extratunnel/shield-android/security/advisories/new) or email **someet@extratunnel.ai**. We confirm within 3 working days. See [SECURITY.md](SECURITY.md).
 
 <!-- readme:h:license -->
-## License
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-license.svg"><img alt="License: AGPL-3.0, or a commercial licence." src=".github/readme/light/h-license.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="license"></a><!-- art:heading ## License -->
 
 - **Code:** [GNU Affero General Public License v3.0 only](LICENSE). If you run a changed version as a network service, offer its source to its users.
 - **Commercial licence:** for closed products and enterprise terms, see [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) or email someet@extratunnel.ai.
@@ -179,8 +232,14 @@ Found a vulnerability? Please don't open a public issue. Report it privately thr
 - **Third-party material** (Phishing.Database, the Inter font, AndroidX and others) keeps its own licence: see [NOTICE](NOTICE).
 
 <!-- readme:h:trademarks-and-forks -->
-## Trademarks and forks
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-trademarks-and-forks.svg"><img alt="Trademarks and forks: Fork the code, not the name." src=".github/readme/light/h-trademarks-and-forks.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="trademarks-and-forks"></a><!-- art:heading ## Trademarks and forks -->
 
 Forks are welcome. "ExtraTunnel", the logo and the app icons are trademarks and aren't covered by the licences above, so **a fork you distribute needs its own name, icon and application ID**, and should point at its own servers (`API_BASE` in `app/build.gradle.kts`). [CONTRIBUTING.md](CONTRIBUTING.md#forks-and-rebranding) lists the places to change, and [TRADEMARKS.md](TRADEMARKS.md) has the full policy. "Based on ExtraTunnel" is fine.
 
 <!-- readme:footer -->
+<!-- art:start -->
+<a href="https://extratunnel.ai/?utm_source=github&utm_medium=readme&utm_campaign=shield-android"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/footer.svg"><img alt="ExtraTunnel. Calls, texts, links. Checked on your phone. extratunnel.ai" src=".github/readme/light/footer.svg" width="100%"></picture></a>
+<!-- art:end -->
